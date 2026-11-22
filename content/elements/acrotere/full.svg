@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 168 400 162" fill="none" class="lpv">
+  <style>
+    .s,.d{stroke-linecap:round;stroke-linejoin:round;pointer-events:all}
+    .s{fill:var(--graphic-fill,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}
+    .d{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-opacity:.55;stroke-width:.75}
+    [data-part]{cursor:pointer}
+    [data-part]:hover :is(.s,.d),
+    [data-part].is-active :is(.s,.d){
+      stroke:var(--accent-interactive,currentColor);
+      stroke-opacity:1
+    }
+  </style>
+
+  <!-- Pediment -->
+  <g data-part="pediment">
+    <path class="s" d="M24 300L376 300L376 312L24 312Z"/>
+    <path class="d" d="M24 306L376 306"/>
+    <path class="s" d="M44 312L356 312L356 326L44 326Z"/>
+    <path class="d" d="M44 319L356 319"/>
+    <path class="s" d="M50 300L200 242L350 300L319 300L200 254L81 300Z"/>
+    <path class="d" d="M66 300L200 248L334 300"/>
+  </g>
+
+  <!-- Corner acroterions -->
+  <g data-part="corner-acroterion">
+    <g transform="translate(40 300) scale(.75) translate(-40 -300)">
+      <path class="s" d="M32.5 300L32.5 286.5L47.5 286.5L47.5 300"/>
+      <path class="s" d="M30.25 286.5L49.75 286.5L49.75 282L30.25 282Z"/>
+      <path class="s" d="M34.75 282C34 271.5 38.5 264 40 258C41.5 264 46 271.5 45.25 282"/>
+      <path class="d" d="M40 280.5L40 264"/>
+    </g>
+    <g transform="translate(360 300) scale(.75) translate(-360 -300)">
+      <path class="s" d="M367.5 300L367.5 286.5L352.5 286.5L352.5 300"/>
+      <path class="s" d="M369.75 286.5L350.25 286.5L350.25 282L369.75 282Z"/>
+      <path class="s" d="M365.25 282C366 271.5 361.5 264 360 258C358.5 264 354 271.5 354.75 282"/>
+      <path class="d" d="M360 280.5L360 264"/>
+    </g>
+  </g>
+
+  <!-- Apex stack: pedestal, acroterion, and palmette share one pivot at the pediment apex (200,242),
+       so the pedestal base meets the roofline and each piece stays aligned with the one below it -->
+  <g data-part="pedestal" transform="translate(200 242) scale(.75) translate(-200 -242)">
+    <path class="s" d="M186.5 247L186.5 216L213.5 216L213.5 247"/>
+    <path class="s" d="M182 216L218 216L218 210L182 210Z"/>
+  </g>
+
+  <g data-part="apex-acroterion" transform="translate(200 242) scale(.75) translate(-200 -242)">
+    <path class="s" d="M197 210C186.5 210 174.5 207 171.5 198C169.25 191.25 176 186.75 181.25 189C185.75 191.25 183.5 198 178.25 196.5"/>
+    <path class="d" d="M195.5 207C188 206.25 180.5 203.25 176.75 198"/>
+    <path class="s" d="M203 210C213.5 210 225.5 207 228.5 198C230.75 191.25 224 186.75 218.75 189C214.25 191.25 216.5 198 221.75 196.5"/>
+    <path class="d" d="M204.5 207C212 206.25 219.5 203.25 223.25 198"/>
+  </g>
+
+  <g data-part="palmette" transform="translate(200 242) scale(.75) translate(-200 -242)">
+    <path class="d" d="M200 199.5L200 210"/>
+    <path class="s" d="M194.75 192.75C194.75 198 197 199.5 200 199.5C203 199.5 205.25 198 205.25 192.75Z"/>
+    <g transform="rotate(-46 200 192)">
+      <path class="s" d="M200 190.5C195.5 180 195.5 166.5 200 151.5C204.5 166.5 204.5 180 200 190.5Z"/>
+      <path class="d" d="M200 187.5L200 159"/>
+    </g>
+    <g transform="rotate(-23 200 192)">
+      <path class="s" d="M200 190.5C195.5 180 195.5 166.5 200 151.5C204.5 166.5 204.5 180 200 190.5Z"/>
+      <path class="d" d="M200 187.5L200 159"/>
+    </g>
+    <g>
+      <path class="s" d="M200 190.5C195.5 180 195.5 166.5 200 151.5C204.5 166.5 204.5 180 200 190.5Z"/>
+      <path class="d" d="M200 187.5L200 159"/>
+    </g>
+    <g transform="rotate(23 200 192)">
+      <path class="s" d="M200 190.5C195.5 180 195.5 166.5 200 151.5C204.5 166.5 204.5 180 200 190.5Z"/>
+      <path class="d" d="M200 187.5L200 159"/>
+    </g>
+    <g transform="rotate(46 200 192)">
+      <path class="s" d="M200 190.5C195.5 180 195.5 166.5 200 151.5C204.5 166.5 204.5 180 200 190.5Z"/>
+      <path class="d" d="M200 187.5L200 159"/>
+    </g>
+  </g>
+</svg>

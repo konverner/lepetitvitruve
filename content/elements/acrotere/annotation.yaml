@@ -1,0 +1,25 @@
+name:
+  fr: Acrotère
+  en: Acroterion
+gender:
+  fr: n.m.
+slug:
+  fr: acrotere
+  en: acroterion
+aliases:
+  fr: []
+  en: []
+category: ornament
+parts:
+- { id: apex-acroterion, label: { fr: Acrotère de faîte } }
+- { id: corner-acroterion, label: { fr: Acrotère d'angle } }
+- { id: pedestal, label: { fr: Socle / Dé } }
+- { id: palmette, label: { fr: Palmette sculptée } }
+- { id: pediment, label: { fr: Fronton } }
+tags:
+  - style/antique
+  - style/classical
+  - style/neoclassical
+  - region/europe
+  - rarity/rare
+  - mood/curious
