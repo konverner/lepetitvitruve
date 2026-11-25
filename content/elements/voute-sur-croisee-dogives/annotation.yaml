@@ -19,8 +19,9 @@ tags:
   - mood/curious
   - rarity/common
 parts:
-  - { id: ogive, label: { fr: Ogive } }
-  - { id: cle-de-voute, label: { fr: Clé de voûte } }
-  - { id: voutain, label: { fr: Voûtain } }
-  - { id: arc-doubleau, label: { fr: Arc doubleau } }
-  - { id: arc-formeret, label: { fr: Arc formeret } }
+  - { id: ogive, label: { fr: Ogive, en: Rib } }
+  - { id: cle-de-voute, label: { fr: Clé de voûte, en: Keystone } }
+  - { id: voutain, label: { fr: Voûtain, en: Vault segment } }
+  - { id: arc-doubleau, label: { fr: Arc doubleau, en: Double arch } }
+  - { id: arc-formeret, label: { fr: Arc formeret, en: Formed arch } }
+  - { id: colonnes, label: { fr: Colonnes, en: Columns } }
