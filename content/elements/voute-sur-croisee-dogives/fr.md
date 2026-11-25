@@ -17,10 +17,10 @@ Esthétiquement, elle accentue l'élan vertical et l'allure majestueuse des nefs
 
 ## Exemples
 
-On la trouve principalement au plafond des grands édifices religieux gothiques à travers l'Europe. La basilique Saint-Denis, bâtiment clé de la naissance de l'architecture gothique, en couvre la nef et le chœur, et elle s'observe à grande hauteur dans la cathédrale Notre-Dame de Chartres.
+On la trouve principalement au plafond des grands édifices religieux gothiques, notemmant en France.
 
-* Basilique Saint-Denis, Saint-Denis, France
+- [Basilique Saint-Denis, Saint-Denis, France](https://maps.app.goo.gl/Ubh7aa1JdMSGoKQc7)
 
-* Cathédrale Notre-Dame de Chartres, Chartres, France
+- Cathédrale Notre-Dame de Chartres, Chartres, France
 
-* Cathédrale de Durham, Durham, Royaume-Uni
+- Cathédrale de Durham, Durham, Royaume-Uni
