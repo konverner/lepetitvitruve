@@ -7,8 +7,8 @@ slug:
   fr: colonne-ionique
   en: greek-ionic-column
 aliases:
-  fr: [Ordre ionique grec, Colonne ionique]
-  en: [Greek Ionic order, Ionic column]
+  fr: [Ordre ionique]
+  en: [Ionic order]
 category: support
 parts:
   - { id: entablature, label: { fr: Entablement } }
