@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <title>Claustra</title>
+  <style>.s,.d,.g,.h,.k,.p{stroke-linecap:round;stroke-linejoin:round;pointer-events:all}.s{fill:var(--graphic-fill,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.p{fill:var(--bg-page);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.d{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-opacity:.55;stroke-width:.75}.g{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-opacity:.4;stroke-width:.75;stroke-dasharray:3 3}.h{fill:transparent;stroke:none}.k{fill:none;stroke:transparent;stroke-width:10}[data-part]{cursor:pointer}[data-part]:hover :is(.s,.d,.g,.p),[data-part].is-active :is(.s,.d,.g,.p),[data-part].active :is(.s,.d,.g,.p){stroke:var(--accent-interactive);stroke-opacity:1}</style>
+
+  <path class="d" d="M24 268H376"/>
+  <path class="g" d="M36 273H364"/>
+
+  <g data-part="soubassement">
+    <path class="h" d="M48 236H352V268H48Z"/>
+    <path class="s" d="M48 236H352V268H48Z"/>
+    <path class="d" d="M48 242H352M48 255H352M124 242V255M200 242V255M276 242V255M86 255V268M162 255V268M238 255V268M314 255V268"/>
+  </g>
+
+  <g data-part="pilier">
+    <path class="h" d="M48 56H80V236H48ZM320 56H352V236H320Z"/>
+    <path class="s" d="M48 56H80V236H48ZM320 56H352V236H320Z"/>
+    <path class="d" d="M54 56V236M74 56V236M326 56V236M346 56V236M48 116H80M48 176H80M320 116H352M320 176H352"/>
+  </g>
+
+  <g data-part="couronnement">
+    <path class="h" d="M40 36H360V56H40Z"/>
+    <path class="s" d="M40 36H360V56H40Z"/>
+    <path class="d" d="M40 42H360M44 52H356"/>
+  </g>
+
+  <g data-part="element-ajoure">
+    <path class="h" d="M80 56H320V236H80Z"/>
+    <path class="s" d="M80 56H320V236H80Z"/>
+    <path class="s" d="M140 56V236M200 56V236M260 56V236M80 116H320M80 176H320"/>
+    <path class="d" d="M84 60H136V112H84ZM144 60H196V112H144ZM204 60H256V112H204ZM264 60H316V112H264ZM84 120H136V172H84ZM144 120H196V172H144ZM204 120H256V172H204ZM264 120H316V172H264ZM84 180H136V232H84ZM144 180H196V232H144ZM204 180H256V232H204ZM264 180H316V232H264Z"/>
+  </g>
+
+  <g data-part="jour">
+    <path class="p" d="M110 68L128 86L110 104L92 86ZM170 68L188 86L170 104L152 86ZM230 68L248 86L230 104L212 86ZM290 68L308 86L290 104L272 86Z"/>
+    <path class="d" d="M96 90L114 72M156 90L174 72M216 90L234 72M276 90L294 72"/>
+    <path class="p" d="M110 128L128 146L110 164L92 146ZM170 128L188 146L170 164L152 146ZM230 128L248 146L230 164L212 146ZM290 128L308 146L290 164L272 146Z"/>
+    <path class="d" d="M96 150L114 132M156 150L174 132M216 150L234 132M276 150L294 132"/>
+    <path class="p" d="M110 188L128 206L110 224L92 206ZM170 188L188 206L170 224L152 206ZM230 188L248 206L230 224L212 206ZM290 188L308 206L290 224L272 206Z"/>
+    <path class="d" d="M96 210L114 192M156 210L174 192M216 210L234 192M276 210L294 192"/>
+  </g>
+</svg>

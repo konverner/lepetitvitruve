@@ -1,0 +1,28 @@
+name:
+  fr: Claustra
+  en: Claustra
+gender:
+  fr: n.m.
+slug:
+  fr: claustra
+  en: claustra
+aliases:
+  fr:
+    - Mur ajouré
+  en:
+    - Breeze block wall
+category: structure
+parts:
+  - { id: couronnement, label: { fr: Couronnement } }
+  - { id: element-ajoure, label: { fr: Élément ajouré } }
+  - { id: jour, label: { fr: Jour } }
+  - { id: pilier, label: { fr: Pilier d'encadrement } }
+  - { id: soubassement, label: { fr: Soubassement } }
+tags:
+  - category/wall
+  - category/openings-niches
+  - style/modern
+  - mood/curious
+  - rarity/uncommon
+  - style/antique
+  - region/europe
