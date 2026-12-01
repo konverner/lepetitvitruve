@@ -1,0 +1,29 @@
+name:
+  fr: Ronde-bosse
+  en: Sculpture in the round
+gender:
+  fr: n.f.
+slug:
+  fr: ronde-bosse
+  en: sculpture-in-the-round
+aliases:
+  fr:
+    - sculpture en ronde-bosse
+  en:
+    - Freestanding sculpture
+    - Statue in the round
+category: ornament
+parts:
+  - { id: tete, label: { fr: Tête } }
+  - { id: torse, label: { fr: Torse } }
+  - { id: draperie, label: { fr: Draperie } }
+  - { id: plinthe, label: { fr: Plinthe } }
+  - { id: socle, label: { fr: Socle } }
+tags:
+  - category/decor
+  - style/antique
+  - style/baroque
+  - style/mannerism
+  - rarity/common
+  - mood/curious
+  - mood/dramatic
