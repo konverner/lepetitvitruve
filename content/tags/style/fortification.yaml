@@ -1,0 +1,7 @@
+key: style/fortification
+slug: { fr: fortification, en: fortification }
+label: { fr: "Fortification", en: "Fortification" }
+description:
+  fr: "Architecture de fortification, avec des murs et des bastions."
+  en: "Fortification architecture, with walls and bastions."
+color: "#d3d3d3" #  light-grey
