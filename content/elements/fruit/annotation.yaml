@@ -1,0 +1,26 @@
+name:
+  fr: Fruit
+  en: Batter
+gender:
+  fr: n.m.
+slug:
+  fr: fruit
+  en: batter
+aliases:
+  fr: []
+  en: []
+category: structure
+parts:
+  - { id: couronnement, label: { fr: Couronnement } }
+  - { id: parement-incline, label: { fr: Parement incliné } }
+  - { id: parement-vertical, label: { fr: Parement vertical } }
+  - { id: pied, label: { fr: Pied du mur } }
+tags:
+  - category/wall
+  - category/mise-en-oeuvre
+  - mood/grounded
+  - mood/raw
+  - mood/protective
+  - rarity/common
+  - style/medieval
+  - style/fortification

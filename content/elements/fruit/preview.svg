@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="lpv">
+  <path stroke-width="2" d="M34 102L53 26L82 26L82 102"/>
+  <path stroke-width="2" d="M50 18L85 18L85 26L50 26Z"/>
+  <path stroke-width="1.25" stroke-dasharray="3 4" d="M34 102L34 26"/>
+  <path stroke-width="1.25" d="M34 26L53 26M38.75 83L82 83"/>
+  <path stroke-width="2" d="M18 102L102 102"/>
+</svg>

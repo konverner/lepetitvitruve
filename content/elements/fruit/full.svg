@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 5 360 480" fill="none" class="lpv">
+<style>.s,.d,.c{stroke-linecap:round;stroke-linejoin:round}.s{fill:var(--graphic-fill,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.d,.c{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-width:.75}.d{stroke-opacity:.55}.c{stroke-opacity:.35;pointer-events:none}.p{stroke-dasharray:4 5}[data-part]{cursor:pointer}[data-part] :is(.s,.d){pointer-events:all}[data-part]:hover :is(.s,.d),[data-part].is-active :is(.s,.d){stroke:var(--accent-interactive);stroke-opacity:1}</style>
+  <path class="c" d="M24 400L336 400M240 112L336 112"/>
+  <path class="c" d="M36 414L24 426M72 414L60 426M108 414L96 426M144 414L132 426M180 414L168 426M216 414L204 426M252 414L240 426M288 414L276 426M324 414L312 426"/>
+  <path class="c" d="M268 126L254 140M312 126L298 140M290 166L276 180M330 166L316 180M268 206L254 220M312 206L298 220M290 246L276 260M330 246L316 260M268 286L254 300M312 286L298 300M290 326L276 340M330 326L316 340M268 366L254 380M312 366L298 380"/>
+  <path class="c" d="M184 88L212 88M184 88L118 352M212 88L212 352"/>
+  <path class="c" d="M188 108L204 104L208 120L192 126ZM178 150L196 144L204 162L186 170ZM170 200L188 192L202 206L194 220L176 218ZM156 250L174 244L182 262L162 270ZM188 252L204 248L206 272L192 276ZM142 306L162 296L174 314L154 326ZM182 308L202 302L204 328L186 332Z"/>
+  <g data-part="parement-incline">
+    <path class="s" d="M156 88L184 88L118 352L90 352Z"/>
+    <path class="d" d="M145 132L173 132M134 176L162 176M123 220L151 220M112 264L140 264M101 308L129 308"/>
+    <path class="d p" d="M78 400L78 88"/>
+    <path class="d" d="M78 300A100 100 0 0 1 102.3 303"/>
+    <path class="d" d="M78 88L156 88M78 82L78 94"/>
+  </g>
+  <g data-part="parement-vertical">
+    <path class="s" d="M212 88L240 88L240 352L212 352Z"/>
+    <path class="d" d="M212 132L240 132M212 176L240 176M212 220L240 220M212 264L240 264M212 308L240 308"/>
+  </g>
+  <g data-part="pied">
+    <path class="s" d="M90 352L240 352L240 400L78 400Z"/>
+    <path class="d" d="M84 376L240 376M126 352L126 376M168 352L168 376M210 352L210 376M105 376L105 400M147 376L147 400M189 376L189 400"/>
+  </g>
+  <g data-part="couronnement">
+    <path class="s" d="M148 64L248 64L248 80L240 88L156 88L148 80Z"/>
+    <path class="d" d="M148 80L248 80"/>
+  </g>
+</svg>
