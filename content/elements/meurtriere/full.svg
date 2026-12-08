@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+<style>.s,.d{stroke-linecap:round;stroke-linejoin:round;pointer-events:all}.s{fill:var(--graphic-fill,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.r{stroke-width:2.5}.d{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-opacity:.55;stroke-width:.75}[data-part]{cursor:pointer}[data-part]:hover :is(.s,.d),[data-part].is-active :is(.s,.d){stroke:var(--accent-interactive);stroke-opacity:1}</style>
+  
+  <path class="s" d="M20 20H200V300H20Z" />
+  <path class="d" d="M20 48H104M116 48H200M20 76H104M116 76H200M20 104H104M116 104H200M20 132H74M146 132H200M20 160H104M116 160H200M20 188H104M116 188H200M20 216H104M116 216H200M20 244H100M120 244H200M20 272H86M134 272H200M64 20V48M156 20V48M42 48V76M178 48V76M72 76V104M148 76V104M46 104V132M174 104V132M46 132V160M174 132V160M72 160V188M148 160V188M42 188V216M178 188V216M68 216V244M152 216V244M44 244V272M176 244V272M64 272V300M156 272V300" />
+
+  
+  <path class="s" d="M236 20H356V30L248 42H236Z" />
+  <path class="d" d="M244 20L236 28M258 20L236 42M272 20L250.3 41.7M286 20L266 40M300 20L281.8 38.2M314 20L297.5 36.5M328 20L313.3 34.7M342 20L329 33M356 20L344.8 31.2" />
+  <path class="s" d="M236 178L356 118V192H236Z" />
+  <path class="d" d="M252 170L236 186M280 156L244 192M308 142L258 192M336 128L272 192M356 122L286 192M356 136L300 192M356 150L314 192M356 164L328 192M356 178L342 192" />
+  <path class="s" d="M356 192H380" />
+
+  
+  <path class="s" d="M236 214H356V224L248 252H236Z" />
+  <path class="d" d="M248 214L236 226M262 214L236 240M276 214L238 252M290 214L253.4 250.6M304 214L272.3 245.7M318 214L291.2 240.8M332 214L310.1 235.9M346 214L329 231M356 218L347.9 226.1" />
+  <path class="s" d="M236 262H248L356 290V300H236Z" />
+  <path class="d" d="M244 262L236 270M255.9 264.1L236 284M267.1 266.9L236 298M278.2 269.8L248 300M289.3 272.7L262 300M300.4 275.6L276 300M311.5 278.5L290 300M322.6 281.4L304 300M333.8 284.2L318 300M344.9 287.1L332 300M356 290L346 300" />
+
+  
+  <g data-part="etrier">
+    <path class="s" d="M248 42L356 30V108L248 162Z" />
+    <path class="d" d="M248 58H356M248 82H356M248 106H356M248 130H312M248 148H276M302 36V58M276 58V82M330 58V82M302 82V106M276 106V130" />
+    <path fill="transparent" pointer-events="all" d="M248 252L356 224V290L248 262Z" />
+    <path class="s" d="M248 252L356 224M248 262L356 290" />
+    <path class="d" d="M356 224V290M284 242.7V271.3M320 233.3V280.7" />
+  </g>
+
+  <g data-part="fente-de-tir">
+    <path class="s" d="M236 168L356 108V118L236 178Z" />
+    <path class="s r" d="M236 168L356 108" />
+    <path class="d" d="M266 153V163M296 138V148M326 123V133" />
+  </g>
+
+  <g data-part="ebrasement">
+    <path fill="transparent" pointer-events="all" d="M104 48H116V236H104ZM236 42H248V88H236ZM236 98H248V144H236ZM236 252H248V262H236Z" />
+    <path class="s" d="M104 126V48H116V126M104 138V236M116 138V236" />
+    <path class="d" d="M107 51V126M113 51V126M107 138V236M113 138V236" />
+    <path class="s" d="M236 42V88M248 42V88M236 42H248M236 98V144M248 98V144" />
+    <path class="d" d="M242 42V88M242 98V144" />
+    <path class="s" d="M236 252H248M236 262H248" />
+    <path class="d" d="M236 257H248" />
+  </g>
+
+  <g data-part="croisillon">
+    <path fill="transparent" pointer-events="all" d="M74 126H104V138H74ZM116 126H146V138H116Z" />
+    <path class="s" d="M104 126H74V138H104M116 126H146V138H116" />
+    <path class="d" d="M77 129H104M77 135H104M77 129V135M116 129H143M116 135H143M143 129V135" />
+    <path class="s" d="M236 88H248V98H236Z" />
+    <path class="d" d="M239 91H245V95H239Z" />
+  </g>
+
+  <g data-part="plongee">
+    <path fill="transparent" pointer-events="all" d="M104 236H116L134 272H86Z" />
+    <path class="s" d="M104 236L86 272H134L116 236" />
+    <path class="d" d="M107 236L92 268H128L113 236M96 260H124" />
+    <path class="s" d="M236 144H248V162L236 168Z" />
+    <path class="d" d="M242 144V165" />
+  </g>
+</svg>

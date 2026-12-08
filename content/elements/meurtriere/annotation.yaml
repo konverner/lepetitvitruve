@@ -1,0 +1,27 @@
+name:
+  fr: Meurtrière
+  en: Arrowslit
+gender:
+  fr: n.f.
+slug:
+  fr: meurtriere
+  en: arrowslit
+aliases:
+  fr: []
+  en:
+    - Arrow loop
+    - Loophole
+category: opening
+parts:
+  - { id: fente-de-tir, label: { fr: Fente de tir } }
+  - { id: croisillon, label: { fr: Croisillon } }
+  - { id: ebrasement, label: { fr: Ébrasement } }
+  - { id: etrier, label: { fr: Étrier } }
+  - { id: plongee, label: { fr: Plongée } }
+tags:
+  - category/openings-niches
+  - style/medieval
+  - style/fortification
+  - region/europe
+  - mood/protective
+  - rarity/medium
