@@ -1,0 +1,25 @@
+name:
+  fr: Mâchicoulis
+  en: Machicolation
+gender:
+  fr: n.m.
+slug:
+  fr: machicoulis
+  en: machicolation
+aliases:
+  fr: []
+  en: []
+category: structure
+tags:
+  - category/wall
+  - region/europe
+  - style/medieval
+  - style/fortification
+  - mood/protective
+  - rarity/medium
+parts:
+  - { id: parapet, label: { fr: Parapet crénelé, en: Crenellated parapet } }
+  - { id: arc, label: { fr: Arceau, en: Arch } }
+  - { id: corbeau, label: { fr: Corbeau, en: Corbel } }
+  - { id: ouverture, label: { fr: Ouverture de tir, en: Murder hole } }
+  - { id: mur, label: { fr: Mur, en: Wall } }
