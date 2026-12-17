@@ -1,0 +1,23 @@
+name:
+  fr: Dôme
+  en: Dome
+gender:
+  fr: n.m.
+slug:
+  fr: dome
+  en: dome
+aliases:
+  fr: []
+  en: []
+category: roof
+tags:
+- region/europe
+- region/near-east
+- region/central-asia
+- style/antique
+- style/renaissance
+- style/classical
+- style/baroque
+- style/byzantine
+- mood/protective
+- rarity/medium

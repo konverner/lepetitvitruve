@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" role="img">
+  <title>Dôme</title>
+  <line x1="14" y1="102" x2="106" y2="102" stroke-width="1.25" />
+  <path stroke-width="2" d="M18 102V95H30M90 95H102V102" />
+  <path stroke-width="1.25" d="M18 95L26 90H30M102 95L94 90H90" />
+  <path stroke-width="2" d="M30 102V74H27V70A36 8 0 0 1 93 70V74H90V102" />
+  <path stroke-width="1.25" d="M30 74A33 6.5 0 0 1 90 74" />
+  <path stroke-width="1.25" d="M37 94V83A4 4 0 0 1 45 83V94ZM55.5 92V81A4.5 4.5 0 0 1 64.5 81V92ZM75 94V83A4 4 0 0 1 83 83V94Z" />
+  <path stroke-width="2" d="M29 70C29 46 41 33 52 30H68C79 33 91 46 91 70" />
+  <path stroke-width="1.25" d="M38 67.6C39 48 47 35 55 30M82 67.6C81 48 73 35 65 30M49.5 66.2C50.5 48 54.5 35 57.5 30M70.5 66.2C69.5 48 65.5 35 62.5 30" />
+  <ellipse cx="60" cy="56" rx="4.2" ry="5.5" stroke-width="1.5" />
+  <path stroke-width="2" d="M52 30V22H68V30M50 22H70M53 22A7 6.5 0 0 1 67 22M60 15.5V10" />
+  <path stroke-width="1.25" d="M56 30V24M60 30V24M64 30V24" />
+</svg>
