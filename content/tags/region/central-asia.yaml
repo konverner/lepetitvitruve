@@ -1,0 +1,7 @@
+key: region/central-asia
+slug: { fr: asie-central, en: central-asia }
+label: { fr: "Asie Centrale", en: "Central Asia" }
+description:
+  fr: "Éléments caractéristiques de l'architecture régionale de l'Asie Centrale."
+  en: "Elements characteristic of regional Central Asian architecture."
+color: "#f4d9cc"
