@@ -1,0 +1,23 @@
+name:
+  fr: Coupole
+  en: Cupola
+gender:
+  fr: n.f.
+slug:
+  fr: coupole
+  en: cupola
+aliases:
+  fr: []
+  en: []
+category: structure
+tags:
+  - region/europe
+  - region/near-east
+  - region/central-asia
+  - style/antique
+  - style/renaissance
+  - style/classical
+  - style/baroque
+  - style/byzantine
+  - mood/protective
+  - rarity/medium
