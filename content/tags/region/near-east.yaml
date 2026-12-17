@@ -1,0 +1,7 @@
+key: region/near-east
+slug: { fr: proche-orient, en: near-east }
+label: { fr: "Orient Proche", en: "Near East" }
+description:
+  fr: "Éléments caractéristiques de l'architecture régionale du Proche-Orient."
+  en: "Elements characteristic of regional Near Eastern architecture."
+color: "#f4d9cc"
