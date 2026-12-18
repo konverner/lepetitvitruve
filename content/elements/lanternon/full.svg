@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img">
+  <title>Lanternon</title>
+  <style>
+    .s, .d, .h, .p { stroke-linecap: round; stroke-linejoin: round; pointer-events: all; }
+    .s { fill: var(--graphic-fill, transparent); stroke: var(--graphic-stroke, currentColor); stroke-width: 1.5; }
+    .o { fill: var(--bg-surface); }
+    .p { fill: var(--bg-page); stroke: var(--graphic-stroke, currentColor); stroke-width: 1.5; }
+    .d { fill: none; stroke: var(--graphic-stroke, currentColor); stroke-opacity: 0.55; stroke-width: 0.75; }
+    .h { fill: transparent; stroke: none; }
+    [data-part] { cursor: pointer; }
+    [data-part]:hover :is(.s, .d, .p),
+    [data-part].is-active :is(.s, .d, .p),
+    [data-part].active :is(.s, .d, .p) {
+      stroke: var(--accent-interactive);
+      stroke-opacity: 1;
+    }
+  </style>
+
+  <!-- Contexte architectural (statique) : sommet du dôme -->
+  <path class="s" d="M62.2 300A250 250 0 0 1 132 268M268 268A250 250 0 0 1 337.8 300"/>
+  <path class="d" d="M157.9 268Q131.9 284 114.6 300M181 268Q169.3 284 161.4 300M219 268Q230.7 284 238.6 300M242.1 268Q268.1 284 285.4 300"/>
+  <line x1="40" y1="300" x2="360" y2="300" stroke="var(--text-muted)" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Socle -->
+  <g data-part="socle">
+    <path class="h" d="M132 234H268V268H132Z"/>
+    <path class="s" d="M134 234H266V240H134Z"/>
+    <path class="s" d="M138 240H262V261H138Z"/>
+    <path class="s" d="M132 261H268V268H132Z"/>
+    <path class="d" d="M175 240V261M225 240V261"/>
+  </g>
+
+  <!-- Baies ajourées -->
+  <g data-part="baie">
+    <path class="h" d="M148 126H170V234H148ZM180 126H220V234H180ZM230 126H252V234H230Z"/>
+    <path class="p" d="M151 234V160A8 12 0 0 1 167 160V234Z"/>
+    <path class="d" d="M159 148V234M151 160H167"/>
+    <path class="p" d="M184 234V160A16 16 0 0 1 216 160V234Z"/>
+    <path class="d" d="M200 144V234M184 160H216"/>
+    <path class="p" d="M233 234V160A8 12 0 0 1 249 160V234Z"/>
+    <path class="d" d="M241 148V234M233 160H249"/>
+  </g>
+
+  <!-- Colonnettes -->
+  <g data-part="colonnette">
+    <path class="h" d="M137 126H148V234H137ZM170 126H180V234H170ZM220 126H230V234H220ZM252 126H263V234H252Z"/>
+    <path class="s o" d="M138 126H148V132H138ZM139.5 132H146.5V228H139.5ZM138 228H148V234H138Z"/>
+    <path class="s o" d="M170 126H180V132H170ZM171.5 132H178.5V228H171.5ZM170 228H180V234H170Z"/>
+    <path class="s o" d="M220 126H230V132H220ZM221.5 132H228.5V228H221.5ZM220 228H230V234H220Z"/>
+    <path class="s o" d="M252 126H262V132H252ZM253.5 132H260.5V228H253.5ZM252 228H262V234H252Z"/>
+  </g>
+
+  <!-- Coupolon -->
+  <g data-part="coupolon">
+    <path class="h" d="M128 64H272V126H128Z"/>
+    <path class="s" d="M128 112H272V119H264V126H136V119H128Z"/>
+    <path class="d" d="M128 119H272"/>
+    <path class="s" d="M140 112C142 84 164 67 190 64H210C236 67 258 84 260 112Z"/>
+    <path class="d" d="M200 64V112M175 112C176 84 185 67 195 64M225 112C224 84 215 67 205 64"/>
+  </g>
+
+  <!-- Amortissement -->
+  <g data-part="amortissement">
+    <path class="h" d="M188 22H212V64H188Z"/>
+    <path class="s" d="M190 58H210V64H190Z"/>
+    <circle class="s" cx="200" cy="51.5" r="6.5"/>
+    <path class="s" d="M198 45L200 24L202 45Z"/>
+  </g>
+</svg>

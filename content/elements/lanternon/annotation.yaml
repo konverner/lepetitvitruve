@@ -1,0 +1,27 @@
+name:
+  fr: Lanternon
+  en: Lantern
+gender:
+  fr: n.m.
+slug:
+  fr: lanternon
+  en: lantern
+aliases:
+  fr:
+    - Lanterneau
+  en:
+    - Roof lantern
+    - Cupola lantern
+category: roof
+tags:
+  - region/europe
+  - style/renaissance
+  - style/baroque
+  - rarity/medium
+
+parts:
+  - { id: amortissement, label: { fr: Amortissement } }
+  - { id: coupolon, label: { fr: Coupolon } }
+  - { id: colonnette, label: { fr: Colonnette } }
+  - { id: baie, label: { fr: Baie ajourée } }
+  - { id: socle, label: { fr: Socle } }

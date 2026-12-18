@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Lanternon</title>
+  <path stroke-width="1.25" d="M16 104A76 76 0 0 1 36 93M84 93A76 76 0 0 1 104 104"/>
+  <path stroke-width="2" d="M36 93V85H84V93Z"/>
+  <path stroke-width="2" d="M40 48V85M80 48V85"/>
+  <path stroke-width="1.25" d="M51 48V85M69 48V85"/>
+  <path stroke-width="2" d="M43 85V60A2.5 5 0 0 1 48 60V85M54 85V60A6 6 0 0 1 66 60V85M72 85V60A2.5 5 0 0 1 77 60V85"/>
+  <path stroke-width="2" d="M35 44H85V48H35Z"/>
+  <path stroke-width="2" d="M39 44A21 19 0 0 1 81 44"/>
+  <path stroke-width="1.25" d="M60 25V44M50 44A10 19 0 0 1 60 25M70 44A10 19 0 0 0 60 25"/>
+  <circle cx="60" cy="22" r="3" stroke-width="2"/>
+  <path stroke-width="2" d="M60 19V11"/>
+</svg>
