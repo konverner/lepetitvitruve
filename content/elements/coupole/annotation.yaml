@@ -21,3 +21,9 @@ tags:
   - style/byzantine
   - mood/protective
   - rarity/medium
+parts:
+  - { id: oculus, label: { fr: Oculus } }
+  - { id: intrados, label: { fr: Intrados } }
+  - { id: calotte, label: { fr: Calotte } }
+  - { id: tambour, label: { fr: Tambour } }
+  - { id: pendentif, label: { fr: Pendentif } }

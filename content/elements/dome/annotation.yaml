@@ -21,3 +21,10 @@ tags:
 - style/byzantine
 - mood/protective
 - rarity/medium
+
+parts:
+  - { id: lanterneau, label: { fr: Lanterneau } }
+  - { id: extrados, label: { fr: Extrados } }
+  - { id: cotes, label: { fr: Côtes } }
+  - { id: lucarne, label: { fr: Lucarne } }
+  - { id: tambour, label: { fr: Tambour } }
