@@ -1,0 +1,27 @@
+name:
+  fr: Rose
+  en: Rose window
+gender:
+  fr: n.f.
+slug:
+  fr: rose
+  en: rose-window
+aliases:
+  fr:
+  - Rosace
+  en:
+  - Catherine window
+category: opening
+tags:
+  - region/france
+  - style/romanesque
+  - style/gothic
+  - rarity/medium
+  - mood/curious
+
+parts:
+  - { id: encadrement, label: { fr: Encadrement } }
+  - { id: remplage, label: { fr: Remplage } }
+  - { id: vitrail, label: { fr: Vitrail } }
+  - { id: meneau, label: { fr: Meneau } }
+  - { id: oculus-central, label: { fr: Oculus central } }
