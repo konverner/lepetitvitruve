@@ -11,8 +11,8 @@ Structurellement, l'épi de faîtage est fixé à l'extrémité du faîtage et n
 ## Exemples
 On l'observe très souvent sur les villas balnéaires, les manoirs régionaux, les édifices de la Renaissance et les maisons bourgeoises du dix-neuvième siècle.
 
-- Château de Chambord, Chambord, France
+- [Château de Chambord, Chambord, France](https://maps.app.goo.gl/AhF8DqbMHeakFLNfA)
 
-- Villa Absolument Renard, Dinard, France
+- [Villa Les Roches Brunes, Dinard, France](https://maps.app.goo.gl/ZCUrC66N6PHXBZm26)
 
-- Château de Chenonceau, Chenonceau, France
+- [Mairie de Saumur, Saumur, France](https://maps.app.goo.gl/XQ5cDdP6UAh1PuBP6)
