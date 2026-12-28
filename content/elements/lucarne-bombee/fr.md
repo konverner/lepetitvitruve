@@ -14,3 +14,5 @@ La lucarne bombée a pour fonction principale d'apporter de la lumière et de l'
 On la rencontre fréquemment sur les toits d'ardoise ou de tuiles des maisons bourgeoises et des demeures traditionnelles.
 
 - [17 Rue Auber, Paris, France](https://maps.app.goo.gl/3F1JGB1h2XJKZq1f9)
+
+- [55 Rue Waldeck Rousseau, Angoulême, France](https://maps.app.goo.gl/Vuc47XueMXdPYbaM9)

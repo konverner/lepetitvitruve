@@ -9,4 +9,8 @@ Structurellement, la lucarne rampante perce le versant de la toiture et doit êt
 ## Exemples
 On la rencontre très fréquemment sur les toits des maisons traditionnelles dans les régions où les toits en pente sont raides.
 
-- 4 Pl. des 6 Montagnes Noires, Colmar, France
+- [4 Pl. des 6 Montagnes Noires, Colmar, France](https://maps.app.goo.gl/31gZBgruhdL5Tx7t9)
+
+- [6 Placitre, Saint-Malo, Bretagne, France](https://maps.app.goo.gl/HBRaxjLghDknzZZPA)
+
+- [177 D677, Bonneville-sur-Touques, Normandie, France](https://maps.app.goo.gl/qR78nZQJ5jv2GqFW6)

@@ -13,8 +13,8 @@ Esthétiquement, elle porte le récit ou le motif décoratif du bâtiment, qu'il
 ## Exemples
 On la trouve principalement sur les temples antiques, les palais de la Renaissance et les grands monuments publics du XIXe siècle. Dans le style art nouveau, elle se caractérise par l'usage de céramique et des motifs floraux.
 
-- Parthénon, Athènes, Grèce
+- [Parthénon, Athènes, Grèce](https://maps.app.goo.gl/ihBFLBph3UTQJY6J9)
 
-- Arc de triomphe de l'Étoile, Paris, France
+- [Arc de triomphe de l'Étoile, Paris, France](https://maps.app.goo.gl/h7B3aZaH59FaZJqK6)
 
 - [Hôtel des ventes, Niort, France](https://maps.app.goo.gl/4jeSke55KLUXqFwW8)

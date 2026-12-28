@@ -11,6 +11,8 @@ Structurellement, la lucarne perce le versant de la toiture et doit être raccor
 ## Exemples
 On la trouve normalement sur les toitures en ardoise des châteaux, des grands hôtels particuliers et des immeubles bourgeois historiques.
 
-- Palais du Commerce, Rennes, France
+- [60 Rue Saint-Nicolas, Saumur, Pays de la Loire](https://maps.app.goo.gl/zLr4LcZHhmBK6oJP8)
+
 - Maison Bowe, Strasbourg, France
+
 - Pavillons sur la Place des Vosges, Paris, France

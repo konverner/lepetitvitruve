@@ -13,7 +13,7 @@ Le balconnet a principalement un rôle décoratif, apportant un élément de rel
 
 On le trouve principalement sur les façades résidentielles des XVIIIe et XIXe siècles, où il permet d'ouvrir largement les fenêtres des étages supérieurs en toute sécurité.
 
-- Palazzo Labia, Venise, Italie
+- [Palazzo Labia, Venise, Italie](https://maps.app.goo.gl/8Qu5Nb1uKomxh7q67)
 
 - [90, boulevard Malesherbes, Paris, France](https://maps.app.goo.gl/f8x3cQ4kZjjnxiUTA)
 

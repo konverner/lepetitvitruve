@@ -11,4 +11,6 @@ Structurellement, la lucarne jacobine perce la toiture et prolonge une partie de
 ## Exemples
 On la rencontre très fréquemment sur les toits d'ardoise ou de tuiles des maisons de ville et des demeures traditionnelles, notamment dans les régions où les toits en pente sont raides.
 
-- Les maisons malouinières de Saint-Malo, Saint-Malo, France
+- [Les maisons malouinières de Saint-Malo, Saint-Malo, France](https://maps.app.goo.gl/FVx5FF21grr5VtX86)
+
+- [50 Rte du Polygone, Strasbourg, France](https://maps.app.goo.gl/mYQApYsBstkWnPvn8)

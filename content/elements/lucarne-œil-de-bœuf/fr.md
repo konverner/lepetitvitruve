@@ -12,4 +12,7 @@ Structurellement, l'œil-de-bœuf perce la toiture par une ouverture ronde ou ov
 On l'observe très souvent sur les toitures mansardées des hôtels particuliers et des châteaux construits entre le XVIIe et le XIXe siècle.
 
 - [31 Pl. Rio de Janeiro, Paris, France](https://maps.app.goo.gl/X7GXeHLMQZ5bMgeB6)
+
 - [Préfecture de Police, Paris, France](https://maps.app.goo.gl/2FwJUvdkatbpMkbx8)
+
+- [57 Nowy Świat, Varsovie, Pologne](https://maps.app.goo.gl/tTH2N2GRL5Cy3Cpq7)

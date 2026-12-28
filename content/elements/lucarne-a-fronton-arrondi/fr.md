@@ -12,5 +12,7 @@ Structurellement, la lucarne perce la toiture pour ouvrir un passage à la lumi�
 On la trouve normalement sur les toitures en ardoise des châteaux, des grands hôtels particuliers et des immeubles bourgeois historiques.
 
 - Palais du Commerce, Rennes, France
-- Maison Bowe, Strasbourg, France
+
+- [Maison Bowe, Strasbourg, France](https://maps.app.goo.gl/jfR1ZnFxNSu6s3as9)
+
 - Pavillons sur la Place des Vosges, Paris, France
