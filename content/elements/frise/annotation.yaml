@@ -15,7 +15,6 @@ parts:
   - { id: frise, label: { fr: Frise } }
   - { id: motifs, label: { fr: Motifs } }
   - { id: architrave, label: { fr: Architrave } }
-  - { id: colonnes, label: { fr: Colonnes } }
 tags:
   - rarity/medium
   - region/europe
