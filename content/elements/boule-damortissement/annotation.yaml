@@ -13,7 +13,7 @@ category: ornament
 tags:
   - region/europe
   - style/classical
-  - mood/grand
+  - mood/imposing
   - rarity/medium
 parts:
   - { id: boule, label: { fr: Boule } }

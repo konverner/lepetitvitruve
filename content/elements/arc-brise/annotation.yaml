@@ -19,7 +19,7 @@ parts:
   - { id: sol, label: { fr: Sol } }
 tags:
   - style/gothic
-  - mood/grand
+  - mood/imposing
   - mood/dramatic
   - region/europe
   - rarity/common

@@ -13,7 +13,7 @@ category: ornament
 tags:
   - region/europe
   - style/gothic
-  - mood/grand
+  - mood/imposing
   - rarity/medium
 parts:
   - { id: fleche, label: { fr: Flèche, en: Spire } }

@@ -1,0 +1,7 @@
+key: mood/imposing
+slug: { fr: imposant, en: imposing }
+label: { fr: Imposant, en: Imposing }
+description:
+  fr: "On se sent massif, puissant et autoritaire."
+  en: "One feels heavy, powerful and authoritative."
+color: "#e6d9f2"
