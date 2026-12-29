@@ -19,6 +19,7 @@ tags:
   - style/classical
   - style/baroque
   - mood/curious
+  - mood/delicate
   - rarity/medium
 parts:
   - { id: corps, label: { fr: Corps du vase } }
