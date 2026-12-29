@@ -1,0 +1,27 @@
+name:
+  fr: Mur-rideau
+  en: Curtain wall
+gender:
+  fr: n.m.
+slug:
+  fr: mur-rideau
+  en: curtain-wall
+aliases:
+  fr:
+    - Façade-rideau
+  en:
+    - Glass curtain wall
+category: structure
+tags:
+  - category/wall
+  - mood/delicate
+  - style/modern
+  - style/contemporary
+  - rarity/common
+
+parts:
+  - { id: montant, label: { fr: Montant } }
+  - { id: traverse, label: { fr: Traverse } }
+  - { id: vitrage, label: { fr: Panneau vitré } }
+  - { id: allege, label: { fr: Allège opaque } }
+  - { id: attache, label: { fr: Attache de dalle } }

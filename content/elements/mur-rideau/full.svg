@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img">
+  <title>Mur-rideau</title>
+  <style>
+    .s, .d, .g, .h, .o, .p { stroke-linecap: round; stroke-linejoin: round; pointer-events: all; }
+    .s { fill: var(--graphic-fill, transparent); stroke: var(--graphic-stroke, currentColor); stroke-width: 1.5; }
+    .o { fill: var(--bg-surface, transparent); stroke: var(--graphic-stroke, currentColor); stroke-width: 1.5; }
+    .p { fill: var(--bg-page, transparent); stroke: var(--graphic-stroke, currentColor); stroke-width: 1.5; }
+    .d { fill: none; stroke: var(--graphic-stroke, currentColor); stroke-opacity: 0.55; stroke-width: 0.75; }
+    .g { fill: none; stroke: var(--graphic-stroke, currentColor); stroke-opacity: 0.4; stroke-width: 0.75; stroke-dasharray: 3 3; }
+    .h { fill: transparent; stroke: none; }
+    [data-part] { cursor: pointer; }
+    [data-part]:hover :is(.s, .o, .p, .d),
+    [data-part].is-active :is(.s, .o, .p, .d),
+    [data-part].active :is(.s, .o, .p, .d) {
+      stroke: var(--accent-interactive, currentColor);
+      stroke-opacity: 1;
+    }
+  </style>
+
+  <!-- Contexte architectural (statique) : structure porteuse en béton et nez de dalle -->
+  <path class="g" d="M56 122H300M56 146H300M56 238H300M56 262H300"/>
+  <!-- Retour de coupe sur les dalles de plancher à droite -->
+  <path class="d" d="M304 122H364V146H304M304 238H364V262H304"/>
+  <path class="g" d="M336 32V122M336 146V238M336 262V280"/>
+  <line x1="364" y1="32" x2="364" y2="280" stroke="var(--text-muted)" stroke-opacity="0.4" stroke-width="1"/>
+  <!-- Hachures légères des coupes de dalle -->
+  <path class="d" d="M312 122L304 130M326 122L304 144M340 122L316 146M354 122L330 146M364 126L344 146M364 140L358 146"/>
+  <path class="d" d="M312 238L304 246M326 238L304 260M340 238L316 262M354 238L330 262M364 242L344 262M364 256L358 262"/>
+  <!-- Double ligne de sol -->
+  <line x1="28" y1="280" x2="376" y2="280" stroke="var(--text-muted)" stroke-opacity="0.5" stroke-width="1.2"/>
+  <line x1="52" y1="285" x2="352" y2="285" stroke="var(--text-muted)" stroke-opacity="0.25" stroke-width="0.8"/>
+
+  <!-- Panneaux vitrés -->
+  <g data-part="vitrage">
+    <rect class="h" x="64" y="38" width="72" height="76"/>
+    <rect class="h" x="144" y="38" width="72" height="76"/>
+    <rect class="h" x="224" y="38" width="72" height="76"/>
+    <rect class="h" x="64" y="154" width="72" height="76"/>
+    <rect class="h" x="144" y="154" width="72" height="76"/>
+    <rect class="h" x="224" y="154" width="72" height="76"/>
+    <path class="d" d="M76 62L92 46M82 68L104 46M156 62L172 46M162 68L184 46M236 62L252 46M242 68L264 46"/>
+    <path class="d" d="M76 178L92 162M82 184L104 162M156 178L172 162M162 184L184 162M236 178L252 162M242 184L264 162"/>
+    <rect class="d" x="67" y="41" width="66" height="70"/>
+    <rect class="d" x="147" y="41" width="66" height="70"/>
+    <rect class="d" x="227" y="41" width="66" height="70"/>
+    <rect class="d" x="67" y="157" width="66" height="70"/>
+    <rect class="d" x="147" y="157" width="66" height="70"/>
+    <rect class="d" x="227" y="157" width="66" height="70"/>
+  </g>
+
+  <!-- Allèges opaques isolantes -->
+  <g data-part="allege">
+    <rect class="p" x="64" y="120" width="72" height="28"/>
+    <rect class="p" x="144" y="120" width="72" height="28"/>
+    <rect class="p" x="224" y="120" width="72" height="28"/>
+    <rect class="p" x="64" y="236" width="72" height="28"/>
+    <rect class="p" x="144" y="236" width="72" height="28"/>
+    <rect class="p" x="224" y="236" width="72" height="28"/>
+    <path class="d" d="M64 127H136M64 134H136M64 141H136M144 127H216M144 134H216M144 141H216M224 127H296M224 134H296M224 141H296"/>
+    <path class="d" d="M64 243H136M64 250H136M64 257H136M144 243H216M144 250H216M144 257H216M224 243H296M224 250H296M224 257H296"/>
+  </g>
+
+  <!-- Traverses horizontales -->
+  <g data-part="traverse">
+    <rect class="o" x="64" y="32" width="72" height="6"/>
+    <rect class="o" x="144" y="32" width="72" height="6"/>
+    <rect class="o" x="224" y="32" width="72" height="6"/>
+    <rect class="o" x="64" y="114" width="72" height="6"/>
+    <rect class="o" x="144" y="114" width="72" height="6"/>
+    <rect class="o" x="224" y="114" width="72" height="6"/>
+    <rect class="o" x="64" y="148" width="72" height="6"/>
+    <rect class="o" x="144" y="148" width="72" height="6"/>
+    <rect class="o" x="224" y="148" width="72" height="6"/>
+    <rect class="o" x="64" y="230" width="72" height="6"/>
+    <rect class="o" x="144" y="230" width="72" height="6"/>
+    <rect class="o" x="224" y="230" width="72" height="6"/>
+    <rect class="o" x="64" y="264" width="72" height="16"/>
+    <rect class="o" x="144" y="264" width="72" height="16"/>
+    <rect class="o" x="224" y="264" width="72" height="16"/>
+    <path class="d" d="M64 270H136M144 270H216M224 270H296"/>
+  </g>
+
+  <!-- Montants verticaux -->
+  <g data-part="montant">
+    <rect class="o" x="56" y="32" width="8" height="248"/>
+    <rect class="o" x="136" y="32" width="8" height="248"/>
+    <rect class="o" x="216" y="32" width="8" height="248"/>
+    <rect class="o" x="296" y="32" width="8" height="248"/>
+    <path class="d" d="M60 32V280M140 32V280M220 32V280M300 32V280"/>
+  </g>
+
+  <!-- Attaches de dalle (équerres d'ancrage) -->
+  <g data-part="attache">
+    <rect class="h" x="300" y="114" width="32" height="24"/>
+    <rect class="h" x="300" y="230" width="32" height="24"/>
+    <path class="o" d="M304 118H312V124H328V130H304Z"/>
+    <circle class="s" cx="321" cy="127" r="1.6"/>
+    <circle class="s" cx="308" cy="121" r="1.4"/>
+    <path class="o" d="M304 234H312V240H328V246H304Z"/>
+    <circle class="s" cx="321" cy="243" r="1.6"/>
+    <circle class="s" cx="308" cy="237" r="1.4"/>
+  </g>
+</svg>
