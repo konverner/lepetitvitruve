@@ -15,4 +15,4 @@ On la trouve normalement sur les toitures en ardoise des châteaux, des grands h
 
 - Maison Bowe, Strasbourg, France
 
-- Pavillons sur la Place des Vosges, Paris, France
+- [Pavillons sur la Place des Vosges, Paris, France](https://maps.app.goo.gl/BkizqCb4TfJdU2SU8)

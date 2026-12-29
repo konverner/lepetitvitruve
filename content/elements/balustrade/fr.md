@@ -12,8 +12,8 @@ La balustrade a principalement un rôle de sécurité, empêchant les chutes dep
 
 On la retrouve sur la plupart des façades classiques, des ponts monumentaux et des terrasses de châteaux en Europe.
 
-- Palazzo Labia, Venise, Italie
+- [Palazzo Labia, Venise, Italie](https://maps.app.goo.gl/TSMmUwSg8tZjU7yt5)
 
-- Le pont Alexandre III, Paris, France
+- [Le pont Alexandre III, Paris, France](https://maps.app.goo.gl/8hzpZ8dmSnEBankd6)
 
-- La terrasse du Jardin du Luxembourg, Paris, France
+- [La terrasse du Jardin du Luxembourg, Paris, France](https://maps.app.goo.gl/cVXwNQkHwnXtcY2X7)
