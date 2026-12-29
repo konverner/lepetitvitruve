@@ -18,7 +18,7 @@ tags:
   - region/europe
   - style/baroque
   - style/gothic
-  - mood/grand
+  - mood/imposing
   - rarity/common
 parts:
   - { id: garde-corps, label: { fr: Garde-corps } }
