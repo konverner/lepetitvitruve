@@ -1,0 +1,7 @@
+key: mood/serene
+slug: { fr: serein, en: serene }
+label: { fr: Serein, en: Serene }
+description:
+  fr: "On se sent calme, paisible et harmonieux."
+  en: "One feels calm, peaceful and harmonious."
+color: "#dfe9e4"

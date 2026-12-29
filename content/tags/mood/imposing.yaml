@@ -4,4 +4,4 @@ label: { fr: Imposant, en: Imposing }
 description:
   fr: "On se sent massif, puissant et autoritaire."
   en: "One feels heavy, powerful and authoritative."
-color: "#e6d9f2"
+color: "#f4cccc" # pastel pale red

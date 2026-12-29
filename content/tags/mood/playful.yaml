@@ -1,0 +1,7 @@
+key: mood/playful
+slug: { fr: ludique, en: playful }
+label: { fr: Ludique, en: Playful }
+description:
+  fr: "On se sent joyeux, fantaisiste et espiègle."
+  en: "One feels joyful, whimsical and mischievous."
+color: "#f7e7d4"

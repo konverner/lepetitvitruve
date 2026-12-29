@@ -1,0 +1,7 @@
+key: style/contemporary
+slug: { fr: contemporain, en: contemporary }
+label: { fr: "Contemporain", en: "Contemporary" }
+description:
+  fr: "Architecture actuelle, caractérisée par l'innovation et l'adaptation aux besoins modernes. Conserve les éléments de la fin du XXe et du XXIe siècle (comme les façades à double peau ou les auvents paramétriques) distincts du modernisme du milieu du siècle."
+  en: "Current architecture, characterized by innovation and adaptation to modern needs. Keeps late-20th/21st-c. elements (like double-skin façades or parametric canopies) distinct from mid-century modern."
+color: "#e3e0f5"

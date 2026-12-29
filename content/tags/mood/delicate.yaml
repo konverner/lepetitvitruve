@@ -1,0 +1,7 @@
+key: mood/delicate
+slug: { fr: délicat, en: delicate }
+label: { fr: Délicat, en: Delicate }
+description:
+  fr: "On se sent fragile, subtil et raffiné"
+  en: "One feels fragile, subtle and refined"
+color: "#f2e4ea"
