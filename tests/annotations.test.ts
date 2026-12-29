@@ -4,14 +4,14 @@ import { buildAnnotationGroups, type TagDefinition } from '../src/lib/annotation
 const definitions = new Map<string, TagDefinition>([
   ['style/classical', { label: 'Classique', color: '#d9e4f5' }],
   ['region/europe', { label: 'Europe' }],
-  ['mood/grand', { label: 'Grand' }],
+  ['mood/imposing', { label: 'Grand' }],
   ['rarity/rare', { label: 'Rare' }],
 ]);
 
 describe('buildAnnotationGroups', () => {
   it('orders groups as Style, Région, Sentiment, Rarité and skips empty ones', () => {
     const groups = buildAnnotationGroups(
-      ['rarity/rare', 'mood/grand', 'region/europe', 'style/classical'],
+      ['rarity/rare', 'mood/imposing', 'region/europe', 'style/classical'],
       definitions,
     );
     expect(groups.map((g) => g.title)).toEqual(['Style', 'Région', 'Sentiment', 'Rareté']);
