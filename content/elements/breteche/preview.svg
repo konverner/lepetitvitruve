@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" role="img">
+  <title>Bretèche</title>
+  <path stroke-width="1.25" d="M16 100H108M20 100V20M104 100V20" />
+  <path stroke-width="2" d="M54 67H66" />
+  <path stroke-width="1.25" d="M45 60H62M48 60L56 67M53 60L61 67M58 60L66 67" />
+  <path stroke-width="2" d="M32 58V63H42V58M42 58L54 67V72L42 63M32 63L36 66H46M36 66V71H46V66M46 71L54 77V72M36 71L40 74H50M40 74V79H50V74M50 79L54 82V77M40 79L44 82H54" />
+  <path stroke-width="2" d="M62 58V63H72V58M72 58L84 67V72L72 63M62 63L66 66H76M66 66V71H76V66M76 71L84 77V72M66 71L70 74H80M70 74V79H80V74M80 79L84 82V77M70 79L74 82H84" />
+  <path stroke-width="2" d="M32 32V58H72V32M72 58L84 67V24M28 32H76L88 20H40Z" />
+  <path stroke-width="1.25" d="M34 26H82M44 32L56 20M60 32L72 20M47 44H57" />
+  <path stroke-width="2" d="M52 38V52" />
+</svg>

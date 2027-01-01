@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img">
+  <title>Bretèche</title>
+  <style>.s,.d,.h,.o,.p{stroke-linecap:round;stroke-linejoin:round;pointer-events:all}.s{fill:var(--graphic-fill,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.o{fill:var(--bg-surface,transparent)}.p{fill:var(--bg-page,transparent);stroke:var(--graphic-stroke,currentColor);stroke-width:1.5}.d{fill:none;stroke:var(--graphic-stroke,currentColor);stroke-opacity:.55;stroke-width:.75}.h{fill:transparent;stroke:none}[data-part]{cursor:pointer}[data-part]:hover :is(.s,.d,.p),[data-part].is-active :is(.s,.d,.p),[data-part].active :is(.s,.d,.p){stroke:var(--accent-interactive,currentColor);stroke-opacity:1}</style>
+
+  <!-- Contexte architectural statique : mur de courtine en pierre et porte cintrée -->
+    <path stroke="var(--text-muted,currentColor)" stroke-opacity=".28" stroke-width=".75" stroke-linecap="round" d="M48 20H352M48 46H352M48 72H352M48 98H352M48 124H352M48 150H352M48 176H352M48 202H352M48 228H352M48 254H192.3M247.7 254H352M48 280H171.2M268.8 280H352M48 306H178M262 306H352M74 20V46M126 20V46M318 20V46M100 46V72M300 46V72M340 46V72M74 72V98M322 72V98M100 98V124M300 98V124M340 98V124M74 124V150M322 124V150M100 150V176M300 150V176M340 150V176M74 176V202M322 176V202M100 202V228M300 202V228M340 202V228M74 228V254M126 228V254M322 228V254M100 254V280M152 254V280M288 254V280M340 254V280M74 280V306M126 280V306M322 280V306M100 306V334M152 306V334M288 306V334M340 306V334" />
+  <path stroke="var(--text-muted,currentColor)" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round" d="M178 334V298A42 42 0 0 1 262 298V334M168 298A52 52 0 0 1 272 298" />
+  <path stroke="var(--text-muted,currentColor)" stroke-opacity=".35" stroke-width=".75" stroke-linecap="round" d="M168 298H178M262 298H272M175 272L183.6 277M265 272L256.4 277M194 253L199 261.6M246 253L241 261.6M220 246V256M220 256V334M199 261.6V334M241 261.6V334M178 302H214M226 302H262M178 326H214M226 326H262" />
+  <line x1="28" y1="334" x2="372" y2="334" stroke="var(--text-muted,currentColor)" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round" />
+  <line x1="60" y1="340" x2="340" y2="340" stroke="var(--text-muted,currentColor)" stroke-opacity=".25" stroke-width=".8" stroke-linecap="round" />
+
+  
+  <!-- Mâchicoulis (large ouverture de tir vertical sous le plancher entre les deux corbeaux) -->
+  <g data-part="machicoulis">
+    <path class="p" d="M159.2 158H223.2L252 182H188Z"/>
+    <path class="d" d="M162.8 161H226.8M167.6 165H231.6M173.6 170H237.6M180.8 176H244.8M169 158L197.8 182M179 158L207.8 182M189 158L217.8 182M199 158L227.8 182M209 158L237.8 182"/>
+    <path class="h" d="M159.2 158H216V166L219 174.5L228 182H188Z"/>
+  </g>
+
+  <!-- Corbeaux à trois ressauts chanfreinés portant la bretèche en encorbellement -->
+  <g data-part="corbeau">
+    <!-- Corbeau gauche -->
+    <path class="s o" d="M176 212L188 222V242L179 234.5L176 226Z"/>
+    <path class="s o" d="M151 234.5H179L188 242H160Z"/>
+    <path class="s o" d="M148 226H176L179 234.5H151Z"/>
+    <path class="s o" d="M148 212H176V226H148Z"/>
+    <path class="s o" d="M164 182L188 202V222L167 204.5L164 196Z"/>
+    <path class="s o" d="M139 204.5H167L176 212H148Z"/>
+    <path class="s o" d="M136 196H164L167 204.5H139Z"/>
+    <path class="s o" d="M136 182H164V196H136Z"/>
+    <path class="s o" d="M152 152L188 182V202L155 174.5L152 166Z"/>
+    <path class="s o" d="M127 174.5H155L164 182H136Z"/>
+    <path class="s o" d="M124 166H152L155 174.5H127Z"/>
+    <path class="s o" d="M124 152H152V166H124Z"/>
+    <path class="d" d="M124 163H152L188 193M136 193H164L188 213M148 223H176L188 233"/>
+    <!-- Corbeau droit -->
+    <path class="s o" d="M268 212L280 222V242L271 234.5L268 226Z"/>
+    <path class="s o" d="M243 234.5H271L280 242H252Z"/>
+    <path class="s o" d="M240 226H268L271 234.5H243Z"/>
+    <path class="s o" d="M240 212H268V226H240Z"/>
+    <path class="s o" d="M256 182L280 202V222L259 204.5L256 196Z"/>
+    <path class="s o" d="M231 204.5H259L268 212H240Z"/>
+    <path class="s o" d="M228 196H256L259 204.5H231Z"/>
+    <path class="s o" d="M228 182H256V196H228Z"/>
+    <path class="s o" d="M244 152L280 182V202L247 174.5L244 166Z"/>
+    <path class="s o" d="M219 174.5H247L256 182H228Z"/>
+    <path class="s o" d="M216 166H244L247 174.5H219Z"/>
+    <path class="s o" d="M216 152H244V166H216Z"/>
+    <path class="d" d="M216 163H244L280 193M228 193H256L280 213M240 223H268L280 233"/>
+  </g>
+
+  <!-- Parapet (logette maçonnée en saillie : sous-face de linteau, joue latérale et face frontale) -->
+  <g data-part="parapet">
+    <path class="s o" d="M152 152H216V158H159.2Z"/>
+    <path class="s o" d="M244 70L280 40V182L244 152Z"/>
+    <path class="s o" d="M124 70H244V152H124Z"/>
+    <path class="d" d="M124 92H178.5M189.5 92H244L280 122M124 108H169M199 108H244L280 138M124 124H177.1M190.9 124H244L280 154M124 140H244L280 170M124 149H152M216 149H244L280 179M152 140V152M162 140L164 152M173 140L174.5 152M195 140L193.5 152M206 140L204 152M216 140V152M148 75V92M220 75V92M136 92V108M160 92V108M208 92V108M232 92V108M148 108V124M220 108V124M136 124V140M160 124V140M208 124V140M232 124V140M244 76L280 106M254 68.3L280 90M263.6 60.3L280 74M262 91V107M262 123V139M262 155V167"/>
+  </g>
+
+  <!-- Meurtrière cruciforme à orifice inférieur -->
+  <g data-part="meurtriere">
+    <rect class="h" x="166" y="80" width="36" height="58"/>
+    <path class="d" d="M178.5 83H189.5V99H199V109H189.5V121.9A7.5 7.5 0 1 1 178.5 121.9V109H169V99H178.5Z"/>
+    <path class="p" d="M181.5 86H186.5V102H196V106H186.5V123.3A4.5 4.5 0 1 1 181.5 123.3V106H172V102H181.5Z"/>
+  </g>
+
+  <!-- Toiture en appentis couverte d'ardoises -->
+  <g data-part="toiture">
+    <path class="s o" d="M152 30H288V34H152Z"/>
+    <path class="s o" d="M110 69H246V75H110Z"/>
+    <path class="s o" d="M246 69L288 34V40L246 75Z"/>
+    <path class="s o" d="M110 69L152 34H288L246 69Z"/>
+    <path class="d" d="M118.4 62H254.4M126.8 55H262.8M135.2 48H271.2M143.6 41H279.6M132.7 69L141.1 62M155.3 69L163.7 62M178 69L186.4 62M200.7 69L209.1 62M223.3 69L231.7 62M129.7 62L138.1 55M152.4 62L160.8 55M175.1 62L183.5 55M197.7 62L206.1 55M220.4 62L228.8 55M243.1 62L251.5 55M149.5 55L157.9 48M172.1 55L180.5 48M194.8 55L203.2 48M217.5 55L225.9 48M240.1 55L248.5 48M146.5 48L154.9 41M169.2 48L177.6 41M191.9 48L200.3 41M214.5 48L222.9 41M237.2 48L245.6 41M259.9 48L268.3 41M166.3 41L174.7 34M188.9 41L197.3 34M211.6 41L220 34M234.3 41L242.7 34M256.9 41L265.3 34"/>
+  </g>
+</svg>

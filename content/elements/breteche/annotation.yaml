@@ -1,0 +1,33 @@
+name:
+  fr: Bretèche
+  en: Brattice
+gender:
+  fr: n.f.
+slug:
+  fr: breteche
+  en: brattice
+aliases:
+  fr:
+    - bretesse
+    - bretesche
+    - balcon à mâchicoulis 
+  en:
+    - breteche
+    - box machicolation
+category: structure
+tags:
+  - region/europe
+  - style/medieval
+  - style/fortification
+  - style/renaissance
+  - style/baroque
+  - mood/protective
+  - mood/imposing
+  - mood/solemn
+  - rarity/medium
+parts:
+  - { id: toiture, label: { fr: Toiture } }
+  - { id: parapet, label: { fr: Parapet } }
+  - { id: meurtriere, label: { fr: Meurtrière } }
+  - { id: machicoulis, label: { fr: Mâchicoulis } }
+  - { id: corbeau, label: { fr: Corbeau } }
